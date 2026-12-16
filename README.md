@@ -1,295 +1,236 @@
-# Komosese-Ashbourne-Mashishi
+# 👋 Hi, I'm a Cybersecurity & Microsoft Security Professional
 
-# Hi, I'm Komosese Ashbourne Mashishi 👋
+### SOC Analyst L1/L2 | Microsoft Security | Security Engineering | Penetration Testing
 
-## 👨‍💻 About Me
-I have experience in IT Technical Support, I currently hold an **NQF 5 Information Technology in System Support, and currently studying NQF 5 Occupational Certificate in Cybersecurity Analyst**. A **Cybersecurity and Cloud Security Professional** with a strong interest in **Security Operations Centre (SOC), Identity and Access Management (IAM), Microsoft Azure, and Cloud Security**. 
+I'm an IT professional with **2 years and 6 months of IT experience**, specialising in IT support, infrastructure, Microsoft technologies and cybersecurity.
 
-I am building practical skills through hands-on labs, cybersecurity projects, Microsoft technologies, and continuous learning. My goal is to develop from an entry-level cybersecurity professional into advanced roles in **SOC, IAM, Cloud Security, Security Architecture, and eventually cybersecurity leadership**.
+My professional development is focused on becoming a well-rounded **Security Operations Centre (SOC) Analyst**, with the technical capabilities to investigate security incidents, analyse network traffic, detect threats, respond to attacks and strengthen organisational security environments.
+
+I'm particularly interested in the Microsoft Security ecosystem, including Microsoft Sentinel, Microsoft Defender, Microsoft Entra ID, Microsoft Intune and Azure security services.
+
+I also study penetration testing and offensive security techniques to understand attacker behaviour, identify vulnerabilities and improve defensive detection and response capabilities.
 
 ---
 
-## 🎯 Career Interests
+## 🎯 Career Focus
 
-- 🔐 Security Operations Centre (SOC)
-- 🕵️ Threat Detection and Incident Response
-- 👤 Identity and Access Management (IAM)
-- ☁️ Microsoft Azure and Cloud Security
-- 🛡️ Microsoft Entra ID
-- 📱 Microsoft Intune and Endpoint Security
-- 🔎 Vulnerability Management
-- 🚀 Security Architecture
-  
+My technical development focuses on three interconnected areas:
+
+**1. Security Operations (SOC Analyst L1/L2)**
+- Security alert monitoring and triage.
+- Security incident investigation.
+- Log analysis and correlation.
+- Network traffic analysis.
+- Threat detection and threat hunting.
+- Endpoint security monitoring.
+- Incident response and escalation.
+- Digital forensics and evidence handling.
+- Threat intelligence and IOC analysis.
+
+**2. Microsoft Security Specialist & Security Engineering**
+- Microsoft Sentinel and KQL.
+- Microsoft Defender XDR.
+- Microsoft Defender for Endpoint.
+- Microsoft Defender for Identity.
+- Microsoft Entra ID.
+- Identity and Access Management (IAM).
+- Conditional Access and MFA.
+- Privileged Identity Management (PIM).
+- Microsoft Intune.
+- Microsoft Azure security.
+- Security posture management and vulnerability management.
+
+**3. Penetration Testing & Offensive Security**
+- Reconnaissance and information gathering.
+- Network scanning and enumeration.
+- Vulnerability identification and assessment.
+- Web application security testing.
+- Active Directory security assessments.
+- Authentication and access control testing.
+- Understanding exploitation techniques.
+- Security validation and remediation.
+- Mapping offensive techniques to MITRE ATT&CK.
+
+My objective is to understand both sides of cybersecurity: how attacks happen and how security teams detect, investigate and prevent them.
+
 ---
 
-## 🛠️ Technical Skills
+## 🏅 Certifications & Qualifications
 
-### Cybersecurity
-- Security Monitoring
-- Threat Detection
-- Incident Response Fundamentals
-- Vulnerability Management
-- Windows Security
-- Firewall and Network Protection
-- Event Log Analysis
-- Risk Assessment
-- Cybersecurity Governance
+### CompTIA
+- CompTIA Network+
+- CompTIA Security+
 
-### Identity and Access Management
-- Microsoft Entra ID
-- User and Group Management
-- Role-Based Access Control (RBAC)
-- Multi-Factor Authentication (MFA)
-- Conditional Access
-- Privileged Identity Management (PIM)
-- Access Reviews
-- Identity Governance
-- Enterprise Applications
-- Application Registrations
-- Managed Identities
+### Microsoft Certifications
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
+- Microsoft Certified: Azure Security Engineer Associate (AZ-500)
+- Microsoft Certified: Security Operations Analyst Associate (SC-200)
+- Microsoft Certified: Identity and Access Administrator Associate (SC-300)
 
-### Cloud and Microsoft Technologies
-- Microsoft Azure
-- Azure Security
-- Microsoft Defender
-- Microsoft Sentinel
-- Microsoft Intune
-- Microsoft 365
-- Azure Active Directory / Microsoft Entra ID
-- Azure Networking
-- Diagnostic Settings
-- Azure RBAC
+### Academic Qualifications
+- NQF Level 5 – Cybersecurity Analyst
+- NQF Level 5 – IT System Support
+- NQF Level 4 – National Senior Certificate
 
-### Networking
-- TCP/IP
-- DNS
-- DHCP
-- IP Addressing
-- VPN
-- Firewalls
-- Network Troubleshooting
-- Active Directory
+---
 
-### Operating Systems and Support
-- Windows 10/11 Administration
-- Windows Server 2019
-- Windows Troubleshooting
-- Microsoft 365 Troubleshooting
-- Outlook and Teams Support
-- Active Directory Fundamentals
-- Remote Desktop Support
-- Hardware Troubleshooting
-- Endpoint Management
+## 🛡️ SOC & Security Operations Skills
 
-### Tools and Technologies
-- Microsoft Sentinel
-- Microsoft Defender
-- Microsoft Entra ID
-- Microsoft Intune
-- Azure Portal
-- PowerShell
+### SOC Level 1 – Security Monitoring and Alert Triage
+- Security alert monitoring.
+- Initial alert validation.
+- False-positive identification.
+- Event and log analysis.
+- IOC investigation.
+- Phishing email analysis.
+- Suspicious sign-in investigation.
+- Endpoint security alert investigation.
+- Incident documentation.
+- Security incident escalation.
+
+### SOC Level 2 – Investigation and Incident Response
+- Advanced security incident investigation.
+- Correlation of security events.
+- Network traffic analysis.
+- Threat hunting.
+- Endpoint investigation.
+- Malware behaviour analysis.
+- Digital forensic investigation.
+- Root cause analysis.
+- Incident containment and remediation.
+- MITRE ATT&CK mapping.
+- Security incident reporting.
+
+---
+
+## ☁️ Microsoft Security & Engineering Technologies
+
+| Technology | Focus |
+|---|---|
+| Microsoft Sentinel | SIEM, analytics rules, incidents and hunting |
+| Microsoft Defender XDR | Cross-domain threat detection and response |
+| Defender for Endpoint | Endpoint detection and investigation |
+| Microsoft Entra ID | Identity and access security |
+| Microsoft Intune | Endpoint management and security |
+| Microsoft Azure | Cloud infrastructure and security |
+| KQL | Security queries, hunting and investigation |
+| PowerShell | Administration and security automation |
+| Microsoft Graph | Identity and security automation |
+
+---
+
+## 🔍 Offensive Security & Penetration Testing
+
+I am developing offensive security knowledge to strengthen my defensive security capabilities.
+
+### Areas of Development
+- Network reconnaissance and enumeration.
+- Vulnerability assessment.
+- Web application penetration testing.
+- Active Directory attack paths.
+- Password security assessments.
+- Privilege escalation concepts.
+- Understanding common exploitation techniques.
+- Security misconfiguration identification.
+- Attack simulation in controlled lab environments.
+
+### Tools and Platforms
+- Kali Linux
+- Nmap
+- Burp Suite
+- Metasploit Framework
 - Wireshark
-- GitHub
-- Linux
-- Windows Event Viewer
-- Task Manager
----
+- OWASP ZAP
+- TryHackMe
+- PortSwigger Web Security Academy
 
-## 🏆 Certifications and Learning
+**My approach:** Understand the attack, identify the evidence, develop the detection and recommend the appropriate security controls.
 
-### Completed Certifications
-
-- ✅ CompTIA Network+
-- ✅ Microsoft AZ-500: Azure Security Engineer Associate
-- ✅ Microsoft AZ-900: Azure Fundamentals
-- ✅ Microsoft SC-200: Security Operations Analyst Associate
-- ✅ Microsoft SC-900: Security, Compliance, and Identity Fundamentals
-- ✅ Microsoft SC-300: Identity and Access Administrator
-
-### Currently Studying
-
-- ⏳ CompTIA Security+
-- ⏳ Microsoft SC-100: Cybersecurity Architect
-- ⏳ Microsoft AI-900: Azure AI Fundamentals
----
-
-# 📂 Featured Projects
-
-## 🔐 Identity and Access Management Projects
-
-### Microsoft Entra ID Conditional Access Lab
-Implemented Conditional Access policies to improve identity security and control access to organisational resources.
-
-**Skills Demonstrated:**
-- Conditional Access
-- MFA
-- Identity Security
-- Access Control
-- Policy Configuration
-
-📁 Repository: 
-
-
+All offensive security activities are conducted in authorised labs and environments.
 
 ---
 
-### User and Group Management Lab
-Created and managed users, security groups, and access permissions using Microsoft Entra ID.
+## 🧰 Network Security Monitoring & Digital Forensics
 
-**Skills Demonstrated:**
-- User Management
-- Group Management
-- Role-Based Access Control
-- Identity Administration
+### Network Monitoring
+- Wireshark
+- tcpdump
+- Zeek
+- Suricata
+- Security Onion
+- Nmap
+- Elastic Stack
 
-📁 Repository:
-
-
----
-
-## 🛡️ SOC and Security Projects
-
-### Windows Security Risk Assessment
-Performed a security assessment focused on Windows systems, security updates, firewall configuration, critical assets, threats, and security improvements.
-
-**Skills Demonstrated:**
-- Risk Assessment
-- Windows Security
-- PowerShell
-- Security Updates
-- Firewall Configuration
-- Security Recommendations
-
-📁 Repository: *Coming Soon*
+### Digital Forensics
+- Evidence acquisition and preservation.
+- File hashing and integrity verification.
+- File system analysis.
+- Windows artefact analysis.
+- Event log investigation.
+- Timeline analysis.
+- Network forensic investigation.
+- Forensic reporting.
 
 ---
 
-### SOC Analyst Investigation Labs
-Hands-on security labs focused on identifying, analysing, and investigating potential security events.
+## 🚀 Practical Projects & Security Labs
 
-**Skills Demonstrated:**
-- Security Monitoring
-- Event Analysis
-- Threat Detection
-- Incident Investigation
-- Log Analysis
+I'm building a hands-on portfolio to demonstrate practical cybersecurity and Microsoft engineering capabilities.
 
-📁 Repository: *Coming Soon*
-
----
-
-## ☁️ Azure Security Projects
-
-### Azure Security Monitoring Lab
-Configured and explored Azure security monitoring capabilities.
-
-**Skills Demonstrated:**
-- Azure Security
-- Microsoft Sentinel
-- Security Monitoring
-- Log Analysis
-- Diagnostic Settings
-
-📁 Repository:
-
-
+| Project | Technical Focus |
+|---|---|
+| Microsoft Sentinel SOC Lab | SIEM, KQL, alert triage and investigation |
+| Microsoft Defender Investigation Lab | Endpoint detection and incident response |
+| Network Traffic Analysis Lab | Wireshark, tcpdump and PCAP investigations |
+| Network Security Monitoring Lab | Zeek, Suricata and Security Onion |
+| Digital Forensics Lab | Evidence preservation and forensic analysis |
+| Incident Response Lab | Incident handling, containment and reporting |
+| Threat Hunting Lab | IOC investigation and MITRE ATT&CK |
+| Penetration Testing Lab | Reconnaissance, enumeration and vulnerability assessment |
+| Active Directory Security Lab | Identity security and attack-path investigation |
+| Hybrid Infrastructure Lab | Windows Server, Hyper-V and Microsoft Azure |
+| Identity Security Lab | Entra ID, Conditional Access and PIM |
 
 ---
 
-## 🌐 Networking Projects
+## 📚 Current Learning & Development
 
-### Hybrid Network Infrastructure Design
-Designed a hybrid star-bus network topology connecting multiple locations.
+My ongoing technical development includes:
 
-The project included network infrastructure planning, IP addressing, servers, switches, routers, DNS, DHCP, firewalls, and WAN connectivity.
-
-**Skills Demonstrated:**
-- Network Design
-- IP Addressing
-- DNS
-- DHCP
-- Windows Server
-- Firewalls
-- WAN Connectivity
-- Network Infrastructure
-
-📁 Repository: *Coming Soon*
+- Advanced Microsoft Sentinel and KQL.
+- SOC Level 1 and Level 2 investigation workflows.
+- Microsoft Defender XDR investigations.
+- Advanced network traffic analysis.
+- Digital forensics and incident response.
+- Threat intelligence and threat hunting.
+- Python for cybersecurity automation.
+- PowerShell for Microsoft security administration.
+- Penetration testing and Active Directory security.
+- Cloud security engineering.
 
 ---
 
-# 📊 My Learning Journey
+## 👨‍💻 Professional Background
 
-```text
-IT Support
-    │
-    ▼
-SOC Analyst / IAM Analyst
-    │
-    ├───────────────┐
-    ▼               ▼
-SOC Level 2      IAM Specialist
-    │               │
-    └───────┬───────┘
-            ▼
-   Cloud Security Engineer
-            │
-            ▼
-   Security Architect
-            │
-            ▼
-          CISO
-```
+- 2 years and 6 months of IT industry experience.
+- Tier 2 IT support and technical troubleshooting.
+- Microsoft 365 and identity administration exposure.
+- Infrastructure deployment and hardware installation.
+- IT asset tracking and infrastructure support.
+- Co-facilitation of NQF Level 4 Cloud Computing training for approximately 50 learners.
+
+I bring an infrastructure and support background into cybersecurity, allowing me to understand the systems, identities, networks and endpoints that security teams are responsible for protecting.
 
 ---
 
-## 📚 Current Focus
+## 🌍 Location
 
-I am currently focusing on:
+Johannesburg, South Africa 🇿🇦
 
-- 🔐 Developing SOC Analyst skills
-- 👤 Learning Identity and Access Management
-- ☁️ Improving Azure and Cloud Security knowledge
-- 🛡️ Microsoft Sentinel and security monitoring
-- 📱 Microsoft Intune and Endpoint Security
-- 🐧 Linux for Cybersecurity
-- 💻 PowerShell Automation
+## 🤝 Let's Connect
 
----
+I'm interested in connecting with cybersecurity professionals, SOC analysts, Microsoft security engineers, penetration testers and technology communities.
 
-## 📈 GitHub Goals
+**My mission: Detect threats. Investigate attacks. Engineer secure environments. Continuously improve.**
 
-My goal is to continuously build and document practical projects that demonstrate my skills to potential employers.
-
-I will use this GitHub profile to showcase:
-
-- Cybersecurity Labs
-- SOC Investigation Projects
-- IAM Projects
-- Microsoft Entra ID Labs
-- Azure Security Projects
-- Microsoft Sentinel Labs
-- PowerShell Scripts
-- Windows Security Assessments
-- Network Security Projects
-- Technical Documentation
-
----
-
-## 🤝 Connect With Me
-
-I am open to connecting with cybersecurity, cloud, SOC, IAM, and IT professionals.
-
-### Areas I am interested in:
-
-- Cybersecurity Opportunities
-- SOC Analyst Roles
-- IAM Analyst Roles
-- Cloud Security Roles
-- IT Support and Security Roles
-- Collaboration on Cybersecurity Projects
-
----
-
-> **"Continuous learning and hands-on practice are the foundation of becoming a successful cybersecurity professional."**
-
-⭐ **Feel free to explore my repositories and follow my cybersecurity journey!**
