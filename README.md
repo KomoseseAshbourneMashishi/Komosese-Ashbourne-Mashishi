@@ -1,6 +1,6 @@
 # 👋 Hi, I'm a Cybersecurity & Microsoft Security Professional
 
-### SOC Analyst L1/L2 | Microsoft Security | Security Engineering | Penetration Testing
+### SOC Analyst L1/L2 | Microsoft Security | Penetration Testing
 
 I'm an IT professional with **2 years and 6 months of IT experience**, specialising in IT support, infrastructure, Microsoft technologies and cybersecurity.
 
